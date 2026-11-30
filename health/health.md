@@ -17,7 +17,11 @@ https://www.youtube.com/watch?v=huC2RM7bm_k  Поджелудочная: что 
 https://news.ycombinator.com/item?id=50582069
 
 
-### 
+### Flexibility
+
+https://www.youtube.com/watch?v=RTXTceCypV8
+
+### Fasting
 
 https://scienceinhand.com/72-hour-fasting-can-reset-your-entire-immune-system-usc-study-shows/
 
