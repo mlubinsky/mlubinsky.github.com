@@ -204,7 +204,7 @@ dir /s /a:-d /b 1.gps* | for /f "tokens=*" %%i in ('more') do @echo %%i & for %%
 ```
 ### Folders with pattern
 ```
- for /d %%d in (*) do @echo %%d | findstr /i "AAA"
+for /d %%d in (*) do @echo %%d | findstr /i "AAA"
 
 for /r %i in (<file_pattern>) do @echo %~fi %~zi
 
@@ -252,7 +252,7 @@ ERROR: Data error in 'filename'
 
 7z x archive.7z.001 -oC:\path\to\output
  
-### Detect which compression utility was used to create a multi-volume ZIP archive downloaded to a Windows machine, follow these steps:
+### Detect which compression utility was used to create a multi-volume ZIP archive downloaded to a Windows machine
 
 PKETX    
 PK
@@ -884,15 +884,15 @@ Save this content to a file with a .bat extension, such as change_color.bat, and
 #### Using a Python Script
 
 For a Python script, you can use the os module to call the color command. Here's how to do it:
-``` 
+```python 
 import os
 
 # Change the background color to blue (1) and text color to white (F)
 os.system('color 1F')
-
+```
 
 This script executes the color command to change the cmd.exe background to blue and the text to white.
-
+```
 List of Color Codes
 Here are some color codes you can use:
 
@@ -973,7 +973,7 @@ Save the above content to a file with a .bat extension (e.g., change_text_color.
 
 In a Python script, you can use the os.system function to execute the color command and then print the text:
 
-``` 
+```python
 import os
 
 # Change background to black (0) and text to green (A)
@@ -1302,7 +1302,7 @@ $differentFiles | ForEach-Object { Write-Host $_ }
 
 ```
 ### Compare folders using Python
-```
+```python
 import filecmp
 import os
 
