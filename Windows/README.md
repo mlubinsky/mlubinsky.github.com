@@ -1,8 +1,16 @@
+## Windows
+
+https://github.com/DavidXanatos/TaskExplorer
+
+### rg
 ```
 The ** (double star) in the --glob pattern is used to match across multiple directory levels.
 
 rg --files --glob "/**/GDC_DEV/**/G2_Flip7/**/for_mx_dashboard.csv"
 ```
+
+### cmd for
+
 for /d /r C:\YourFolder %d in (GDC_DEV) do @dir "%d\for_mx_dashboard.csv" /s /b 2>nul
 
 for /d /r C:\YourFolder %d in (GDC_DEV) do @for /d /r "%d" %s in (G2_Flip7) do @if exist "%s\for_mx_dashboard.csv" echo "%s\for_mx_dashboard.csv"
@@ -16,8 +24,9 @@ https://multicommander.com/
 
 ### Rigrep for non-standard extension
  rg "search_string" --type-add "bat:*.bat" --type bat --max-depth 1
+
 # Add records to csv if they do not exist 
-```
+```python
 import csv
 
 def add_strings_to_csv(strings, file_name):
@@ -88,7 +97,7 @@ This recursively searches for .csv files inside any AAA subfolder.
 find /c /v "" "%F" counts the number of lines in each file (/v "" ensures all lines are counted).
 ``` 
 ####  Getting Just the Total Line Count for all .csv in all subfolders under AAA
-```
+```python
 import os
 
 def count_lines_in_csv(directory):
@@ -114,11 +123,11 @@ def count_lines_in_csv(directory):
 if __name__ == "__main__":
     directory = sys.argv[1] if len(sys.argv) > 1 else os.getcwd()
     count_lines_in_csv(directory)
+```
 
 
-
-
-
+### for loop for task above
+```
 
 @echo off
 setlocal enabledelayedexpansion
