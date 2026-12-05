@@ -6,6 +6,14 @@ https://www.youtube.com/watch?v=ssilqVhs270
 https://www.youtube.com/watch?v=dTV-Gi6lVh0  
 https://www.youtube.com/watch?v=Vir1M1CtwNQ  
 
+
+https://www.youtube.com/watch?v=p2Tsc7b74t8 
+30 минут в неделю: на 40% меньше инфарктов после 60, и это не ходьба
+
+https://www.youtube.com/watch?v=wHoFIRw97Tg
+
+https://www.youtube.com/watch?v=iluRUZ8dZ0c
+
 ### Insult
 
 https://www.youtube.com/watch?v=ep04YGKHVh0
