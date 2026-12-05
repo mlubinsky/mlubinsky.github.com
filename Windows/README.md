@@ -4,6 +4,8 @@ https://farmanager.com/
 
 https://github.com/DavidXanatos/TaskExplorer
 
+https://www.freerdp.com/
+
 ### rg
 ```
 The ** (double star) in the --glob pattern is used to match across multiple directory levels.
