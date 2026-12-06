@@ -6,7 +6,7 @@
 - 
 “Shoulda / woulda / coulda” = сокращение от “should have / would have / could have”. «Бы да кабы» + и 3-я форма глагола
 
-
+<https://habr.com/ru/post/465731/> Очень много YouTube-каналов для прокачки английского языка 
 
 <https://habr.com/ru/articles/975970/>  как запомнить формы английских времён 
 
@@ -34,6 +34,7 @@ https://www.youtube.com/watch?v=iv-Y_DZmKdA  MAN / MEN: звук Æ в англ�
 
 <https://medium.com/fantageek/improving-communication-english-pronunciation-108074236c80>
 
+<https://habr.com/ru/post/469101/> как научиться разговаривать как носитель
 
 ##  Others
 
@@ -53,9 +54,9 @@ https://www.youtube.com/watch?v=iv-Y_DZmKdA  MAN / MEN: звук Æ в англ�
 
 <https://stepik.org/course/3124>  Common English Verbs free course
 
-<https://habr.com/ru/post/465731/> Очень много YouTube-каналов для прокачки английского языка 
 
-<https://habr.com/ru/post/469101/>
+
+
 
 <https://forvo.com/>
 
