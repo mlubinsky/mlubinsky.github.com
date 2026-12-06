@@ -22,6 +22,7 @@
 1. трифтонги [aiə] и 
 1. [aʊə] (fire, flower).
 
+https://www.youtube.com/watch?v=iv-Y_DZmKdA  MAN / MEN: звук Æ в английском 
 
 <https://habr.com/ru/companies/englishdom/articles/494934/>   
 
