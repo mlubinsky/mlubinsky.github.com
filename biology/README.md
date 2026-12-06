@@ -7,6 +7,8 @@ https://habr.com/ru/articles/1107050/ Эволюция и термодинами
 
 https://matthewleighton.substack.com/p/how-hot-are-mitochondria How hot is mitochondria?
 
+https://www.nature.com/articles/s44341-026-00042-w
+
 https://habr.com/ru/articles/1099050/
 
 https://pythagoreanuniverse.com/essays/Physics_in_Biology_ru.pdf
