@@ -22,6 +22,9 @@
 1. трифтонги [aiə] и 
 1. [aʊə] (fire, flower).
 
+
+<https://habr.com/ru/companies/englishdom/articles/494934/>   
+
 <https://habr.com/ru/articles/1038060/>
 
 <https://habr.com/ru/company/englishdom/blog/589357>/ Accent
@@ -31,13 +34,13 @@
 <https://medium.com/fantageek/improving-communication-english-pronunciation-108074236c80>
 
 
-## 
+##  Others
 
 <https://www.youtube.com/channel/UCHRAQhDPr9otgt8si7wWUlQ> KIRILL'S ENGLISH
 
 <https://www.youtube.com/watch?v=lacxb-UQn44>  Английский язык с Мариной Озеровой
 
-<https://habr.com/ru/company/englishdom/blog/494934/>
+ 
 
 
 
