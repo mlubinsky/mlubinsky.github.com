@@ -40,6 +40,8 @@ https://www.youtube.com/watch?v=iv-Y_DZmKdA  MAN / MEN: звук Æ в англ�
 
  https://www.youtube.com/@PhoneticFanatic
 
+ https://www.youtube.com/playlist?list=PLYmqlrWxtCnjr62ivxEe4oVuACJIM0JHs
+
 <https://medium.com/fantageek/improving-communication-english-pronunciation-108074236c80>
 
 <https://habr.com/ru/post/469101/> как научиться разговаривать как носитель
