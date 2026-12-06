@@ -2,7 +2,8 @@
 
 - Мог бы мне и позвонить ☎️ = you + could have + called me
 - я бы позвонил, но я работал = I + would have + called, but I was working 
-- ну надо было сказать мне = you + should have + told me 
+- ну надо было сказать мне = you + should have + told me
+- 
 “Shoulda / woulda / coulda” = сокращение от “should have / would have / could have”. «Бы да кабы» + и 3-я форма глагола
 
 <https://habr.com/ru/articles/1038060/>
@@ -11,10 +12,13 @@
 
 <https://habr.com/ru/post/499296/>
 
+## Accent and Prononciation
+
 <https://habr.com/ru/company/englishdom/blog/589357>/ Accent
 
-Youtube channel: PhoneticFanatic
-----------------------------------
+ https://www.youtube.com/@PhoneticFanatic
+
+<https://medium.com/fantageek/improving-communication-english-pronunciation-108074236c80>
 
 
 <https://www.youtube.com/channel/UCHRAQhDPr9otgt8si7wWUlQ> KIRILL'S ENGLISH
@@ -23,7 +27,7 @@ Youtube channel: PhoneticFanatic
 
 <https://habr.com/ru/company/englishdom/blog/494934/>
 
-<https://medium.com/fantageek/improving-communication-english-pronunciation-108074236c80>
+
 
 <https://habr.com/ru/post/474232/>
 
