@@ -6,13 +6,15 @@
 - 
 “Shoulda / woulda / coulda” = сокращение от “should have / would have / could have”. «Бы да кабы» + и 3-я форма глагола
 
-<https://habr.com/ru/articles/1038060/>
 
-<https://habr.com/ru/articles/975970/>
 
-<https://habr.com/ru/post/499296/>
+<https://habr.com/ru/articles/975970/>  как запомнить формы английских времён 
+
+<https://habr.com/ru/post/499296/> Aнглийский для демо (структура, фразы, Q&A, грамматика, советы)
 
 ## Accent and Prononciation
+
+<https://habr.com/ru/articles/1038060/>
 
 <https://habr.com/ru/company/englishdom/blog/589357>/ Accent
 
