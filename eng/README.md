@@ -12,6 +12,10 @@
 
 <https://habr.com/ru/post/499296/> Aнглийский для демо (структура, фразы, Q&A, грамматика, советы)
 
+## Luke Mccarthy
+
+https://www.youtube.com/watch?v=-qL4_rVAFpE&pp=0gcJCagIAYcqIYzv
+
 https://luke-mccarthy.com/
 
 ## Accent and Prononciation
