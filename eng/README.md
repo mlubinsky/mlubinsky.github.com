@@ -51,7 +51,7 @@ https://www.youtube.com/watch?v=iv-Y_DZmKdA  MAN / MEN: звук Æ в англ�
 
 <https://www.youtube.com/channel/UCKMGLK-Inu1lReNdbeYBgOA>
 
-<https://stepik.org/course/3124>
+<https://stepik.org/course/3124>  Common English Verbs free course
 
 <https://habr.com/ru/post/465731/>
 
