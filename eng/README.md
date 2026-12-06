@@ -14,6 +14,14 @@
 
 ## Accent and Prononciation
 
+в русском языке звук [а] один. В английском их 6: 
+1. короткий [ʌ] (duck), 
+1. длинный [a:] (garden), 
+1. широкий [æ] (family), 
+1. дифтонг [ai] (ice), дифтонг [aʊ] (cloud), 
+1. трифтонги [aiə] и 
+1. [aʊə] (fire, flower).
+
 <https://habr.com/ru/articles/1038060/>
 
 <https://habr.com/ru/company/englishdom/blog/589357>/ Accent
@@ -22,6 +30,8 @@
 
 <https://medium.com/fantageek/improving-communication-english-pronunciation-108074236c80>
 
+
+## 
 
 <https://www.youtube.com/channel/UCHRAQhDPr9otgt8si7wWUlQ> KIRILL'S ENGLISH
 
