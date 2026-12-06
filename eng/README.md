@@ -12,6 +12,8 @@
 
 <https://habr.com/ru/post/499296/> Aнглийский для демо (структура, фразы, Q&A, грамматика, советы)
 
+<https://www.youtube.com/playlist?list=PLAU6poKFNl1uEPlZgn9YC0r-ppci_rbDn>
+
 ## Luke Mccarthy
 
 https://www.youtube.com/watch?v=-qL4_rVAFpE&pp=0gcJCagIAYcqIYzv
