@@ -5,6 +5,8 @@ The Unreasonable Effectiveness of Physics in Biology
 
 https://habr.com/ru/articles/1107050/ Эволюция и термодинамика
 
+https://matthewleighton.substack.com/p/how-hot-are-mitochondria How hot is mitochondria?
+
 https://habr.com/ru/articles/1099050/
 
 https://pythagoreanuniverse.com/essays/Physics_in_Biology_ru.pdf
