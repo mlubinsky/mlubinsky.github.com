@@ -33,6 +33,8 @@ https://www.biostars.org/
 
 https://jobim2022.sciencesconf.org/data/pages/JOBIM2022_proceedings_posters_demos.pdf
 
+https://habr.com/ru/articles/1099050/ How life on Earth started 
+
 
 Philipp Kapranov. Evidence for widespread existence of functional novel and non-canonical human transcripts
 
