@@ -12,6 +12,8 @@
 
 <https://habr.com/ru/post/499296/> Aнглийский для демо (структура, фразы, Q&A, грамматика, советы)
 
+https://luke-mccarthy.com/
+
 ## Accent and Prononciation
 
 в русском языке звук [а] один. В английском их 6: 
