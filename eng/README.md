@@ -32,9 +32,11 @@ https://luke-mccarthy.com/
 
 https://www.youtube.com/watch?v=iv-Y_DZmKdA  MAN / MEN: звук Æ в английском 
 
+https://www.youtube.com/watch?v=V9SroGtUgKo. Английские гласные звуки: /ʌ/ 
+
 <https://habr.com/ru/companies/englishdom/articles/494934/>   
 
-<https://habr.com/ru/articles/1038060/>
+<https://habr.com/ru/articles/1038060/> 
 
 <https://habr.com/ru/company/englishdom/blog/589357>/ Accent
 
