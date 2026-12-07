@@ -21,38 +21,7 @@ https://chessreport.ca/review
 
 https://chess-visualization.joshuadam.com/
 
-https://www.openingtree.com/ i
-
-Клюкин Кирилл
-<https://www.youtube.com/playlist?list=PLIraYhW8GJpk1n5JFX0ksINPCm_-VsXif>
-
-Дебют за час. Александр Шиманов
-https://www.youtube.com/playlist?list=PL87ILFQ9vXp3Sv8K5MxHHBdvn5eh3WaZq
-
-Дебют Galchenko
-https://www.youtube.com/playlist?list=PLp8VroLVW1ExTb5o5SOlIwv8Wwl77dq8N
-
-ЕДИНСТВЕННЫЙ дебют за черных, который тебе нужен
-https://www.youtube.com/watch?v=0IXp3csaAUw
-
-Dario
-https://www.youtube.com/playlist?list=PLtaTB2RmCzgJl2cguFvyEQ598CdDbkZay
-
-
-Sergei Krivenko
-https://www.youtube.com/playlist?list=PL8gEgjxQkqm86FE8yGWep_6FYRZLVGthh
-
-Black against d4
-https://www.youtube.com/watch?v=JZ2xVjx19D0
-
-https://www.chessreps.com/
-
-
-
-Flask app to play against chess engines  
-https://github.com/sgriffin53/ccrl_challenger_flask_app  
-https://www.jimmyrustles.com/ccrlchallenger
-
+https://www.openingtree.com/ 
 
 https://chessbook.com/  build your chess repertour
 
@@ -61,6 +30,46 @@ https://www.jimmyrustles.com/chessopeningtheory/
 https://github.com/sgriffin53/openingexplorer_app
 
 https://stepchess.ru/course/60/task/1043/puzzle/5654
+
+### Chessreps https://www.chessreps.com/
+ChessReps is **free to start**. You can play the first line of every course without signing up, and some courses are free in full.  
+https://www.chessreps.com/terms-and-conditions
+
+**Full access costs $34.99 per year on the website.** 
+The annual plan offers a 7-day free trial and automatically charges you when the trial ends unless you cancel beforehand.   
+ ChessReps pricing https://www.chessreps.com/plans
+
+
+### Клюкин Кирилл
+<https://www.youtube.com/playlist?list=PLIraYhW8GJpk1n5JFX0ksINPCm_-VsXif>
+
+### Дебют за час. Александр Шиманов
+https://www.youtube.com/playlist?list=PL87ILFQ9vXp3Sv8K5MxHHBdvn5eh3WaZq
+
+### Дебют Galchenko
+https://www.youtube.com/playlist?list=PLp8VroLVW1ExTb5o5SOlIwv8Wwl77dq8N
+
+ЕДИНСТВЕННЫЙ дебют за черных, который тебе нужен
+https://www.youtube.com/watch?v=0IXp3csaAUw
+
+### Dario
+https://www.youtube.com/playlist?list=PLtaTB2RmCzgJl2cguFvyEQ598CdDbkZay
+
+
+### Sergei Krivenko
+https://www.youtube.com/playlist?list=PL8gEgjxQkqm86FE8yGWep_6FYRZLVGthh
+
+Black against d4
+https://www.youtube.com/watch?v=JZ2xVjx19D0
+
+
+
+Flask app to play against chess engines  
+https://github.com/sgriffin53/ccrl_challenger_flask_app  
+https://www.jimmyrustles.com/ccrlchallenger
+
+
+
 
 - Improve Your Chess Pattern Recognition by IM Arthur van de Oudeweetering
 - How to Reassess Your Chess 4th Edition by IM Jeremy Silman 
@@ -71,7 +80,7 @@ https://stepchess.ru/course/60/task/1043/puzzle/5654
 - IM Jeremy Silman’s Reassess Your Chess Workbook 
 - Techniques of Positional Play by Valeri Bronznik and IM Anatoli Terekhin .
 
-Ian Tsybulkin:
+### Ian Tsybulkin
 
 https://iantsybulkin.medium.com/clustering-openings-of-chess-games-7fe0e36a6fae
 
