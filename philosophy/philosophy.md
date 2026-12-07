@@ -1,4 +1,7 @@
+### Philosophy
 "Если вы гордитесь славой своих предков, вы должны заодно и нести ответственность за их грехи."
+
+Contributing to the happiness of others without any form of expectation or gain.
 
 Чему бы жизнь нас ни учила, но сердце верит в чудеса.
 
