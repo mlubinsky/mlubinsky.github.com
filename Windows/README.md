@@ -6,6 +6,8 @@ https://github.com/DavidXanatos/TaskExplorer
 
 https://www.freerdp.com/
 
+https://habr.com/ru/companies/ruvds/articles/1111388/ Dual Boot
+
 ### rg
 ```
 The ** (double star) in the --glob pattern is used to match across multiple directory levels.
