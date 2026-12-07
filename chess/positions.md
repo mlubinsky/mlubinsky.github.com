@@ -50,6 +50,8 @@ PGN
 In Next position: 1. B:f7 K:f7 2. K:f7 King:f7  3. Qh5+. .. 4. Q:c5 
 <img width="337" height="340" alt="image" src="https://github.com/user-attachments/assets/dc2009a8-7245-4592-8bb8-75c57a3c4d87" />
 
+<img width="298" height="297" alt="image" src="https://github.com/user-attachments/assets/7fd7d591-7e42-4805-a320-ed904ee2d0b8" />
+
 
 ![albine_gambit.png](albine_gambit.png)
 ![m1.png](m1.png)
