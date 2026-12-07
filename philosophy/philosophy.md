@@ -9,32 +9,48 @@ I am a modern day philosopher. I don't practice what I preach.
 
 Сколько дурака не учи, он всё равно всё знает.
 
-Эффект Даннинга-Крюгера: Люди с низким уровнем квалификации делают ошибочные выводы и принимают неудачные решения, но при этом не способны осознать свои ошибки из-за низкого уровня своей квалификации.
+Эффект Даннинга-Крюгера: Люди с низким уровнем квалификации делают ошибочные выводы и принимают неудачные решения,   
+но при этом не способны осознать свои ошибки из-за низкого уровня своей квалификации.
 
 ```
-"Cамое важное, что можно сказать о моих книгах, это что приключения интеллекта играют в них не меньшую роль, чем наблюдения за обществом и отношениями между людьми.
+"Cамое важное, что можно сказать о моих книгах, это что приключения интеллекта играют в них не меньшую роль,
+чем наблюдения за обществом и отношениями между людьми.
 
-Меня восхищает – и возбуждает – любое интеллектуальное любопытство (естественнонаучное, языковое, психологическое), а также литература как сложная, огромная, взаимосвязанная система.
-Сочинительство и теоретические рассуждения для меня суть проявления страсти, как и любая другая человеческая деятельность."
+Меня восхищает – и возбуждает – любое интеллектуальное любопытство (естественнонаучное, языковое, психологическое),
+а также литература как сложная, огромная, взаимосвязанная система.
+Сочинительство и теоретические рассуждения для меня суть проявления страсти,
+как и любая другая человеческая деятельность."
 
 Антония Байетт «Та, которая свистит» (Квартет Фредерики - 4)
 ```
 
-<img width="558" height="580" alt="image" src="https://github.com/user-attachments/assets/f3170369-9b26-4969-82b8-774f78fe77c4" />
 
 <https://assets.press.princeton.edu/chapters/s6681.pdf> Einstein’s Religiosity
 
+```
 — Сколько вы получаете, как королевский астроном? Что? Серьёзно? Я немедленно прикажу повысить вам жалование!    
 — Умоляю, не делайте этого, Ваше Величество! Иначе и эту должность займёт не астроном!
-
-"Если позаниматься понятийной схоластикой и поискать различия между точкой зрения и позицией, то я бы сказал, что позиция это точка зрения, за которую есть готовность зуб отдать".
 ```
-аже страшно себе представить, что есть люди, которых от кражи, измены жене и клеветы удерживает только страх Божий, "Судья моим поступкам, выше, чем моя совесть".
-А если эти граждане, простите за тавтологию, не дай бог, разуверятся? Это что же будет? Они кинуться блудить и грабить, направо и налево?!
-Нет уж, с атеистами как-то спокойнее, они не делают всего вышеперечисленного не за страх, а, буквально, на совесть, потому, что так воспитаны, имеют тонкую душевную организацию, любят людей, или им просто "западло" совершать такие поступки.
-В то же время, от убийства я не советую зарекаться вообще ни кому: ситуации, знаете ли, разные бывают. Например, иногда люди убивают тех, кого, в данный момент, назначили врагом. Некоторые, даже, делают это с чувством выполненного долга. Они что, все поголовно агностики и атеисты? Так ведь нет, в основном, православные!
-Я, возможно, не такой знаток Библии, как вы: скажите, где в ней написано, что заповедь "не убей" имеет избирательных характер, и её применение зависит от воли вышестоящего начальства?
-Так что, не надо мне тут рассказывать про какую-то удивительную, особую нравственность верующих по сравнению с атеистами. 
+
+Если позаниматься понятийной схоластикой и поискать различия между точкой зрения и позицией, 
+то я бы сказал, что позиция это точка зрения, за которую есть готовность зуб отдать.
+
+
+```
+даже страшно себе представить, что есть люди, которых от кражи, измены жене и клеветы удерживает только страх Божий,
+"Судья моим поступкам, выше, чем моя совесть".
+А если эти граждане, простите за тавтологию, не дай бог, разуверятся?
+Это что же будет? Они кинуться блудить и грабить, направо и налево?!
+Нет уж, с атеистами как-то спокойнее, они не делают всего вышеперечисленного не за страх, а, буквально, на совесть,
+потому, что так воспитаны, имеют тонкую душевную организацию, любят людей, или им просто "западло" совершать такие поступки.
+В то же время, от убийства я не советую зарекаться вообще ни кому: ситуации, знаете ли, разные бывают.
+Например, иногда люди убивают тех, кого, в данный момент, назначили врагом.
+Некоторые, даже, делают это с чувством выполненного долга.
+Они что, все поголовно агностики и атеисты? Так ведь нет, в основном, православные!
+Я, возможно, не такой знаток Библии, как вы: скажите, где в ней написано,
+что заповедь "не убей" имеет избирательных характер, и её применение зависит от воли вышестоящего начальства?
+Так что, не надо мне тут рассказывать про какую-то удивительную,
+особую нравственность верующих по сравнению с атеистами. 
 ```
 
 <https://www.youtube.com/watch?v=g6S8rLTVW44> Как жить полной жизнью? Лекция Стэнфордского университета. Грэм Уивер 2024 год
@@ -47,11 +63,13 @@ I am a modern day philosopher. I don't practice what I preach.
 
 <https://news.ycombinator.com/item?id=43868192>
 
-<https://www.youtube.com/watch?v=Zz70rcguxwk 68 Bits of Unsolicited Advice>
+<https://www.youtube.com/watch?v=Zz70rcguxwk> 68 Bits of Unsolicited Advice
 
+## Виктор Франкл в цитатах
 ```
 Огромную психотерапевтическую и психогигиеническую ценность имеет убежденность человека в том, что ему есть ради чего жить.  
-Мы возьмем на себя смелость сказать, что ничто так не помогает человеку преодолевать объективные трудности и переносить субъективные неприятности,  
+Мы возьмем на себя смелость сказать,
+что ничто так не помогает человеку преодолевать объективные трудности и переносить субъективные неприятности,  
 как сознание того, что перед ним стоит жизненно важная задача.  
 Особенно ярко это проявляется в том случае,
 когда человеку эта задача кажется будто специально предназначенной для него лично,    
@@ -59,11 +77,6 @@ I am a modern day philosopher. I don't practice what I preach.
 Такая задача помогает человеку ощутить свою незаменимость, жизнь его приобретает ценность уже потому только, что она неповторима.
 
 Виктор Франкл, "Человек в поисках смысла"
-
-
- 
-Виктор Франкл в цитатах
-
 
 В конце концов, Богу, если он есть, важнее, хороший ли Вы человек, чем то, верите Вы в него или нет.
 
@@ -80,7 +93,8 @@ I am a modern day philosopher. I don't practice what I preach.
 
 ***
 
-Готов сознаться в перфекционизме на манер Сент-Экзюпери, который говорил: «Совершенство достигается не тогда, когда уже нечего прибавить, но когда уже ничего нельзя отнять».
+Готов сознаться в перфекционизме на манер Сент-Экзюпери, который говорил:
+«Совершенство достигается не тогда, когда уже нечего прибавить, но когда уже ничего нельзя отнять».
 
 ***
 
@@ -93,7 +107,8 @@ I am a modern day philosopher. I don't practice what I preach.
 ***
 
 Вы можете лишиться всего в жизни, кроме одного — свободы выбирать реакцию на происходящее.
-Вот что определяет качество прожитой нами жизни — не богатство или нищета, не слава или неизвестность, не здоровье или мучения.
+Вот что определяет качество прожитой нами жизни —
+ не богатство или нищета, не слава или неизвестность, не здоровье или мучения.
 Качество нашей жизни определяется тем, как мы относимся к этим реальностям,
 какое значение мы им приписываем, какое состояние души они нам создают.
 
@@ -110,7 +125,8 @@ I am a modern day philosopher. I don't practice what I preach.
 или как побочный результат любви и преданности другому человеку.
 Счастье должно возникнуть само собой, как и успех; вы должны дать ему возникнуть, но не заботиться о нём.
 Я хочу, чтоб вы прислушивались к тому, что велит вам совесть, и выполняли её советы, употребив на это лучшие силы и знания.
- Тогда вы доживёте до того, чтоб увидеть, как через долгое время — долгое время, я сказал! — успех придёт, и именно потому, что вы забыли о нём думать!
+ Тогда вы доживёте до того, чтоб увидеть, как через долгое время — долгое время, я сказал! — успех придёт,
+ и именно потому, что вы забыли о нём думать!
 
 ***
 
@@ -133,19 +149,25 @@ I am a modern day philosopher. I don't practice what I preach.
 мы должны не спрашивать о смысле жизни,
  а понять, что этот вопрос обращен к нам - ежедневно и ежечасно жизнь ставит вопросы,
 и мы должны на них отвечать - не разговорами или размышлениями, а действием, правильным поведением.
-Ведь жить - в конечном счете значит нести ответственность за правильное выполнение тех задач, которые жизнь ставит перед каждым.
+Ведь жить - в конечном счете значит нести ответственность за правильное выполнение тех задач,
+которые жизнь ставит перед каждым.
 
 ***
 
 Человек способен реализовать свой потенциал лишь в той мере, в какой он выполняет своё предназначение в жизни.
-Я бы развил мысль Пиндара, который утверждал, что человек может стать лишь тем, кем он изначально является, и выразил её словами Ясперса:
+Я бы развил мысль Пиндара, который утверждал, что человек может стать лишь тем,
+кем он изначально является, и выразил её словами Ясперса:
  «Человек обретает себя благодаря делу, которое он считает своим призванием».
 Бумеранг возвращается к охотнику только в том случае, если охотник промахнулся.
-Так и человек изо всех сил стремится к самореализации только в том случае, если он не способен выполнить своё предназначение в жизни или не может даже понять, каково его предназначение.
+Так и человек изо всех сил стремится к самореализации только в том случае,
+если он не способен выполнить своё предназначение в жизни или не может даже понять, каково его предназначение.
 То же самое можно сказать о стремлении к удовольствию и к власти.
  Если ощущение удовольствия является побочным эффектом, возникающим при выполнении своего предназначения,
-то власть служит средством достижения цели, когда для выполнения этого предназначения необходимы определённые общественные и экономические предпосылки.
- В каких же случаях человек добивается лишь «эффекта удовольствия» и ограничивается стремлением к обладанию тем средством достижения цели, которое именуют властью?
+то власть служит средством достижения цели,
+когда для выполнения этого предназначения необходимы определённые общественные и экономические предпосылки.
+
+ В каких же случаях человек добивается лишь «эффекта удовольствия»
+и ограничивается стремлением к обладанию тем средством достижения цели, которое именуют властью?
 Стремление к удовольствию, как и стремление к власти, возникает в результате подавления стремления к смыслу,
 а значит стремление к удовольствию и потребность в самоутверждении — это невротические побуждения.
 Вот почему Фрейд и Адлер, которые сделали все свои открытия при лечении невротиков,
@@ -157,10 +179,179 @@ I am a modern day philosopher. I don't practice what I preach.
  Но если вы перенесете свое внимание на другие вещи, оно придет и тихонько сядет вам на плечо.
 ```
 
+## Viktor Frankl
+```
+Imagine reaching the end of your life and realizing that the person you became was not the person you could have been.
+Not because you lacked talent.
+Not because you lacked intelligence.
+Not because life was unfair.
+But because you spent decades chasing goals that were never truly yours.
+This possibility terrified Austrian psychiatrist Viktor Frankl more than suffering itself.
+And after surviving Nazi concentration camps—where nearly everything could be taken from a human being except one thing—he arrived at a conclusion so powerful that it continues to challenge modern psychology today:
+The greatest tragedy is not suffering. The greatest tragedy is living without meaning.
+Most people spend their entire lives trying to avoid pain.
+Frankl believed they should be asking a completely different question.
+And that strange shift changes everything.
+The Modern Illusion Nobody Talks About
+We live in the most comfortable period in human history.
+We have unlimited entertainment.
+Unlimited information.
+Unlimited distractions.
+Yet rates of anxiety, depression, loneliness, and existential dissatisfaction continue to rise.
+Something doesn’t add up.
+For decades, many people assumed happiness was the ultimate goal.
+Work hard.
+Earn more.
+Acquire more freedom.
+Reduce discomfort.
+Then happiness will arrive.
+Yet countless people achieve those goals and still feel an unsettling emptiness.
+A feeling that something important is missing.
+Frankl called this phenomenon the existential vacuum.
+A condition in which people possess the means to live but lack a reason to live.
+Today, neuroscience increasingly supports the idea that meaning is not merely a philosophical luxury.
+It appears to be a biological necessity.
+Research has linked a strong sense of purpose to lower rates of depression, better stress resilience, improved cardiovascular health, healthier aging, and even reduced mortality risk.
+Meaning doesn’t simply make life feel better.
+It changes how the brain and body respond to life itself.
+Which raises an uncomfortable possibility:
+What if your exhaustion isn’t coming from doing too much?
+What if it’s coming from pursuing things that don’t matter deeply enough?
+The Strange Truth Frankl Discovered in Hell
+Inside the concentration camps, Frankl witnessed something that seemed impossible.
+Some prisoners physically stronger than others gave up and died.
+Others who appeared weaker somehow endured unimaginable suffering.
+Why?
+The answer wasn’t physical strength.
+It wasn’t optimism.
+It wasn’t luck.
+
+Again and again, Frankl observed that those most likely to survive often possessed a powerful reason to continue.
+A child waiting at home.
+A spouse they hoped to see again.
+An unfinished work.
+A responsibility larger than themselves.
+In his famous words:
+Those who have a “why” to live can bear almost any “how.”
+This observation would become one of the foundations of modern meaning-centered psychology.
+Frankl realized that humans are not primarily driven by pleasure.
+Nor by power.
+But by meaning.
+And this is where most people get trapped.
+Because modern culture teaches us to ask:
+“What do I want from life?”
+Frankl believed the deeper question is:
+“What is life asking of me?”
+At first glance, the difference seems small.
+In reality, it changes everything.
+Why Most People Never Become Who They Could Have Been
+The common belief is that self-discovery means looking inward.
+Find yourself.
+Understand yourself.
+Express yourself.
+Frankl offered a radical alternative.
+He believed people do not find themselves through endless self-analysis.
+They find themselves through commitment.
+Responsibility.
+Service.
+Contribution.
+In other words:
+You become yourself by forgetting yourself.
+This sounds completely backward.
+Yet modern psychological research repeatedly finds that people focused exclusively on personal happiness often become less satisfied over time.
+Meanwhile, individuals connected to meaningful goals beyond themselves consistently report higher levels of fulfillment.
+The reason is surprisingly simple.
+The brain adapts quickly to pleasure.
+A bigger house becomes normal.
+A promotion becomes normal.
+More money becomes normal.
+This process is known as hedonic adaptation.
+Meaning operates differently.
+It continually renews itself because it connects us to something larger than immediate gratification.
+Pleasure asks:
+“What can I get?”
+Meaning asks:
+“What can I give?”
+One tends to shrink your world.
+The other expands it.
+If this insight saved you years of confusion, consider supporting my work with a coffee.
+The Silent Danger of Waiting
+Many people assume meaning arrives someday.
+When the career is established.
+When the children are older.
+When there is more time.
+When life finally slows down.
+But Frankl warned that meaning is not discovered passively.
+It is created actively.
+Every day.
+Every decision.
+Every response to adversity.
+And this is where the real danger lies.
+Because years have a way of disappearing.
+The life you imagine living tomorrow slowly becomes the life you never live at all.
+One day becomes one year.
+One year becomes ten.
+Then suddenly you are staring at a version of yourself you barely recognize.
+Not because disaster struck.
+But because drift happened.
+Tiny compromises.
+Tiny delays.
+Tiny acts of avoidance.
+Accumulated over decades.
+Most people do not lose themselves dramatically.
+They lose themselves gradually.
+The Neuroscience of Meaning
+Recent research suggests that purpose influences how the brain processes stress and adversity.
+Individuals with a strong sense of meaning often demonstrate greater psychological resilience under pressure.
+Challenges become interpreted differently.
+The brain perceives hardship less as a threat and more as a mission.
+This distinction matters.
+Because suffering without meaning feels unbearable.
+Suffering connected to purpose feels transformative.
+The event may be identical.
+The interpretation changes everything.
+Frankl’s central insight anticipated this understanding long before brain imaging technology existed.
+Pain is unavoidable.
+Meaning determines whether pain destroys you or develops you.
+The Question That Changes Everything
+If Frankl were alive today, he might ask you a question that feels deeply uncomfortable:
+Are you building a life that impresses people, or a life that fulfills your responsibility to become who you truly could be?
+Those are not always the same thing.
+One is driven by approval.
+The other is driven by meaning.
+One creates temporary satisfaction.
+The other creates lasting significance.
+And perhaps that is the strange truth most people spend decades avoiding:
+Your life is not asking you to be comfortable.
+It is not asking you to be constantly happy.
+It is not asking you to avoid difficulty.
+It is asking you to answer a unique responsibility that belongs to no one else.
+The tragedy is not failing.
+The tragedy is never answering the call at all.
+Final Thought
+At some point, every human being encounters a moment of reckoning.
+A moment when distractions fade.
+Achievements lose their shine.
+Excuses stop working.
+And one question remains:
+Did I become who I was capable of becoming?
+Viktor Frankl believed that answer is determined long before the final chapter.
+It is shaped by the choices you make today.
+The responsibilities you accept.
+The meaning you pursue.
+And whether you have the courage to stop asking what you expect from life—
+and start asking what life expects from you.
+Because the people who ultimately become extraordinary are rarely the most talented.
+They are the ones who discover a reason larger than themselves—and refuse to abandon it.
+```
+ 
+
+### Aforisms
 ```
 Чем меньше знаний, тем крепче убеждения.
 
-Интеллигент без стремления соответствовать достаточно высоким моральным и этическим стандартам — всего лишь интеллектуал. (В крайнем случае — "интеллектуал с пафосом".)  
+Интеллигент без стремления соответствовать достаточно высоким моральным и этическим стандартам —
+ всего лишь интеллектуал. (В крайнем случае — "интеллектуал с пафосом".)  
 А интеллигент без хорошо развитого интеллекта и изрядного образования — "всего лишь" хороший человек.
 
 
@@ -178,18 +369,25 @@ George Bernard Shaw, Man and Superman
 - искренне и глубоко удивляются, когда им рассказываешь,
 что в прошлом случались очень похожие события ("ну надо же, история повторяется!");
 - предлагают для современных проблем решения, которые уже неоднократно применялись в прошлом - и ни разу не сработали;
-- глубоко расстраиваются и возмущаются, когда в определенной ситуации люди ведут себя не так, как хотелось бы, а так, как они обычно вели себя в аналогичных ситуациях в прошлом.
+- глубоко расстраиваются и возмущаются, когда в определенной ситуации люди ведут себя не так, как хотелось бы,
+а так, как они обычно вели себя в аналогичных ситуациях в прошлом.
 Одним словом, хорошая болезнь - склероз: ничего не болит и куча новостей каждый день.
 И еще одна мысль, сформулированная сегодня утром: общество, в котором физики ценятся гораздо выше, чем историки, обречено на регулярные серьезные неприятности.
+```
 
 https://navlasov.livejournal.com/318509.html
 
-
-Например, в Штатах доминирует воспитанное в школе представление о демократии как американском изобретении. Другие страны, принимая демократию, получают патент.
-Соответственно, они не понимают русских — вы же, мол, во время перестройки сами вассальный патент на демократию взяли, так чего вы теперь выпендриваетесь?
+```
+Например, в Штатах доминирует воспитанное в школе представление о демократии как американском изобретении.
+Другие страны, принимая демократию, получают патент.
+Соответственно, они не понимают русских — вы же, мол, во время перестройки сами вассальный патент на демократию взяли,
+так чего вы теперь выпендриваетесь?
 Если что, примерно так же было и у нас во времена ОВД.
-С другой стороны, есть и американские "мы - говно" диссиденты, которые утверждают что отцы-основатели на самом деле украли демократию у ирокезов.
-Кстати, если вы думаете, что Каспаров, со своими призывами бомбить Москву — явление чисто российское, то у Америки был Фишер, который вполне симметрично радовался 9/11 и призывал бомбить Нью-Йорк и Вашингтон.
+С другой стороны, есть и американские "мы - говно" диссиденты,
+которые утверждают что отцы-основатели на самом деле украли демократию у ирокезов.
+Кстати, если вы думаете, что Каспаров, со своими призывами бомбить Москву — явление чисто российское,
+то у Америки был Фишер, который вполне симметрично радовался 9/11 и призывал бомбить Нью-Йорк и Вашингтон.
+
 - Встречал такое рассуждение. Кажется, у политолога Щелина. Он, правда, использовал термин "франшиза" вместо "патент".
 Но я и там, как и у вас, не могу уловить, а на каких условиях выдаются такие патенты и что вообще можно считать нарушением "франшизы"?
  Кто за этим всем следит? И почему "патент" на демократию нужно ассоциировать с чем-то вассальным?
@@ -206,8 +404,9 @@ https://navlasov.livejournal.com/318509.html
 Или, может быть, все проще и дело не в метафизике — есть разделение властей, есть независимый суд, парламент,
 хотя бы на уровне внешних приличий, ну ок, требования франшизы соблюдаются,
 а нет, так и не называйте это демократией.
-https://ivanov-petrov.livejournal.com/2567215.html?thread=268311599#t268311599
 ```
+https://ivanov-petrov.livejournal.com/2567215.html?thread=268311599#t268311599
+
 
 
 https://aeon.co/essays/why-reading-martha-c-nussbaums-philosophy-is-pure-pleasure
@@ -216,9 +415,10 @@ https://news.ycombinator.com/item?id=43291541
 
 https://news.ycombinator.com/item?id=42792718 	Open Socrates by Agnes Callard review – a design for life
 
-```
-https://www.facebook.com/mikhail.katsnelson.1/posts/pfbid02Q3bYiNj9VEsZCUrS3Hn83fs91pjKqAXatdsEZgE6NxzbtXzcsQFwATw8VY2KW16Fl?__cft__[0]=AZUfkHcepk18l1_0l6LpmwADBOVdY8y6Glu6NTiIzxtA-wWafPzvQvoUArkuhwQjgNUYR3mDXhnl5ia9tKbwnyYRqlwS8xOewiystqSPipYMsMgLhec1C9MfGtEdvE3IlYw2J4GCJFayORxMPcaajMCm&__tn__=%2CO%2CP-R
+### Mikhail Katsnelson
 
+https://www.facebook.com/mikhail.katsnelson.1/posts/pfbid02Q3bYiNj9VEsZCUrS3Hn83fs91pjKqAXatdsEZgE6NxzbtXzcsQFwATw8VY2KW16Fl?__cft__[0]=AZUfkHcepk18l1_0l6LpmwADBOVdY8y6Glu6NTiIzxtA-wWafPzvQvoUArkuhwQjgNUYR3mDXhnl5ia9tKbwnyYRqlwS8xOewiystqSPipYMsMgLhec1C9MfGtEdvE3IlYw2J4GCJFayORxMPcaajMCm&__tn__=%2CO%2CP-R
+```
 Когда погребают эпоху,
 Обычно не знают о том.
 А, может быть, просто всем похуй.
@@ -289,9 +489,10 @@ https://www.facebook.com/mikhail.katsnelson.1/posts/pfbid02Q3bYiNj9VEsZCUrS3Hn83
 16.06.2018
 ---
 Mikhail Katsnelson
+```
+### Лев Лосев
 
-
-
+```
 "Памяти Михаила Красильникова"
 
 Песок балтийских дюн, отмытый добела,
@@ -310,7 +511,9 @@ Mikhail Katsnelson
 привратник вслед бредёт и брякает ключами.
 
 Лев Лосев, 18.09.1997.
-*****
+
+```
+
 Делайте что хотите, но пусть это приносит радость
 /Уолт Уитмен/
 
@@ -327,7 +530,7 @@ Mikhail Katsnelson
 
 A great many people think they are thinking when they are merely rearranging their prejudices.”
 - David Bohm
-
+```
 Самое  трудное в разговоре - не домысливать за собеседника.
 Это на самом деле очень трудно, так как почти все обычные высказывания встроены в какие-то стандартные наборы
 - "фашистские", "русофобские", "либеральные", "антисемитские", "сциентистские" и т.п.
@@ -368,9 +571,10 @@ A great many people think they are thinking when they are merely rearranging the
 
 <https://www.youtube.com/playlist?list=PLE1nJ0st5qE_CNAhAdeu5DdU0Oc1UxZqn>
 
-https://www.youtube.com/watch?v=gHbh7Mxg13g  Книга 3. Ч.1 (аудиокнига)
+https://www.youtube.com/watch?v=gHbh7Mxg13g  Книга 3. Ч.1 (аудиокнига). 
 https://www.youtube.com/watch?v=AsvObZyEDrc&pp=0gcJCU0KAYcqIYzv
 
+### Монтень
 ```
 *Монтень. "Опыты", книга III, глава VIII. Об искусстве беседы*
 ----------------------------------------------
