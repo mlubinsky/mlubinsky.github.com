@@ -29,6 +29,8 @@ https://chessbook.com/  build your chess repertour
 
 https://www.jimmyrustles.com/chessopeningtheory/
 
+https://chessiverse.com/resources/openings
+
 https://github.com/sgriffin53/openingexplorer_app
 
 https://stepchess.ru/course/60/task/1043/puzzle/5654
