@@ -1,5 +1,10 @@
 ## Chess
 
+```
+"The ability to play chess is the sign of a gentleman. The ability to play chess well is the sign of a wasted life." 
+ Paul Morphy
+ ```
+
 https://www.aichesscoach.net/
 
 https://mated.gg/
@@ -7,6 +12,17 @@ https://mated.gg/
 https://unichess.ru/learn/debyuty
 
 ### Debutes 
+
+https://news.ycombinator.com/item?id=50744173
+
+https://chessbook.com/
+
+https://chessreport.ca/review
+
+https://chess-visualization.joshuadam.com/
+
+https://www.openingtree.com/ i
+
 Клюкин Кирилл
 <https://www.youtube.com/playlist?list=PLIraYhW8GJpk1n5JFX0ksINPCm_-VsXif>
 
