@@ -3,6 +3,8 @@
 
 Contributing to the happiness of others without any form of expectation or gain.
 
+I am a modern day philosopher. I don't practice what I preach.
+
 Чему бы жизнь нас ни учила, но сердце верит в чудеса.
 
 Сколько дурака не учи, он всё равно всё знает.
