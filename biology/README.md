@@ -11,6 +11,8 @@ https://www.nature.com/articles/s44341-026-00042-w
 
 https://habr.com/ru/articles/1099050/
 
+https://habr.com/ru/articles/1116952/ Biology and Chemistry
+
 https://pythagoreanuniverse.com/essays/Physics_in_Biology_ru.pdf
 
 Alexey Burov Alexei Tsvelik
