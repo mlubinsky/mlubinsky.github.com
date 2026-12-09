@@ -30,7 +30,8 @@ https://luke-mccarthy.com/
 1. трифтонги [aiə] 
 1. [aʊə] (fire, flower)
 
-https://www.youtube.com/watch?v=oVFNfYRLdqs
+https://www.youtube.com/watch?v=oVFNfYRLdqs 
+English Vocabulary: Perfect Pronunciation for 100’s of Words!
 
 https://www.youtube.com/SoundsAmerican
 
@@ -57,6 +58,16 @@ https://www.youtube.com/watch?v=lacxb-UQn44  Звук [r], сочетания dr
 <https://medium.com/fantageek/improving-communication-english-pronunciation-108074236c80>
 
 <https://habr.com/ru/post/469101/> как научиться разговаривать как носитель
+
+
+https://www.facebook.com/MyRussianAccent
+
+https://speak-english.loora.com/
+
+https://englishfulltime.com/ https://englishfulltime.com/48-sounds-masterclass
+
+https://understandingamericans.com/training
+
 
 ##  Others
 
