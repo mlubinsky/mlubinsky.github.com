@@ -30,6 +30,9 @@ https://luke-mccarthy.com/
 1. трифтонги [aiə] 
 1. [aʊə] (fire, flower)
 
+https://www.youtube.com/watch?v=oVFNfYRLdqs
+
+https://www.youtube.com/SoundsAmerican
 
 https://linktr.ee/improvepronunciation
 
