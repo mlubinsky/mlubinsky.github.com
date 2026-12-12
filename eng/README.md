@@ -48,6 +48,8 @@ https://www.youtube.com/watch?v=V9SroGtUgKo. Английские гласные
 
 https://www.youtube.com/watch?v=4SA6Ug-xQEs
 
+https://www.youtube.com/watch?v=HuoWwvsKtWE
+
 https://www.youtube.com/watch?v=5nLXBRywSPI
 
 <https://www.youtube.com/watch?v=c9vAMLqdjRA&list=PLuE-UWqSD08NeyC3FVuozkyX2GCjBxZWz> Английский язык с Мариной Озеровой
