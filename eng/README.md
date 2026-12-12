@@ -46,6 +46,10 @@ https://www.youtube.com/watch?v=iv-Y_DZmKdA  MAN / MEN: звук Æ в англ�
 
 https://www.youtube.com/watch?v=V9SroGtUgKo. Английские гласные звуки: /ʌ/ 
 
+https://www.youtube.com/watch?v=4SA6Ug-xQEs
+
+https://www.youtube.com/watch?v=5nLXBRywSPI
+
 <https://www.youtube.com/watch?v=c9vAMLqdjRA&list=PLuE-UWqSD08NeyC3FVuozkyX2GCjBxZWz> Английский язык с Мариной Озеровой
 
 https://www.youtube.com/watch?v=lacxb-UQn44  Звук [r], сочетания dr, tr. Русские ошибки в английском произношении
