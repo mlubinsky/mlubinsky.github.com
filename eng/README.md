@@ -74,6 +74,9 @@ https://www.youtube.com/watch?v=lacxb-UQn44  Звук [r], сочетания dr
 
 <https://medium.com/fantageek/improving-communication-english-pronunciation-108074236c80>
 
+
+https://www.youtube.com/watch?v=Gmj5Flgs3Rs&list=PLGoW1FvZkI_U6ncSqLm__iHfo2C6AgTKr&index=1
+
 <https://habr.com/ru/post/469101/> как научиться разговаривать как носитель
 
 
