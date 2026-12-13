@@ -49,7 +49,8 @@ https://www.youtube.com/watch?v=iv-Y_DZmKdA  MAN / MEN: звук Æ в англ�
 
 https://www.youtube.com/watch?v=V9SroGtUgKo. Английские гласные звуки: /ʌ/ 
 
-https://www.youtube.com/watch?v=4SA6Ug-xQEs
+https://www.youtube.com/watch?v=4SA6Ug-xQEs 
+3 American Accent Rules That Will Instantly Transform Your Accent
 
 https://www.youtube.com/watch?v=HuoWwvsKtWE
 
