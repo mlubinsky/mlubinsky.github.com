@@ -22,6 +22,9 @@ https://www.youtube.com/watch?v=rKabySLJSA4. Part 2
 
 <https://www.youtube.com/playlist?list=PLAU6poKFNl1uEPlZgn9YC0r-ppci_rbDn>
 
+https://www.youtube.com/watch?v=FeZcOpYWODQ 
+Advanced English: 150 Incredibly Useful Sentences for Everyday Life!
+
 ## Luke Mccarthy
 
 https://www.youtube.com/watch?v=-qL4_rVAFpE&pp=0gcJCagIAYcqIYzv
