@@ -57,6 +57,8 @@ https://www.youtube.com/watch?v=5nLXBRywSPI
 
 <https://www.youtube.com/watch?v=c9vAMLqdjRA&list=PLuE-UWqSD08NeyC3FVuozkyX2GCjBxZWz> Английский язык с Мариной Озеровой
 
+https://www.youtube.com/playlist?list=PLGoW1FvZkI_U6ncSqLm__iHfo2C6AgTKr
+
 https://www.youtube.com/watch?v=lacxb-UQn44  Звук [r], сочетания dr, tr. Русские ошибки в английском произношении
 
 <https://habr.com/ru/companies/englishdom/articles/494934/>   
