@@ -12,7 +12,7 @@ https://www.aichesscoach.net/
 
 https://mated.gg/
 
-
+https://www.youtube.com/@curiouschesschannel6514
 
 ### Debutes 
 
