@@ -1,9 +1,20 @@
 ## Health
 
 #### Pertik
+
+https://www.youtube.com/watch?v=bi8fKZ7YfmU Сердцу нужна СОВСЕМ ДРУГАЯ нагрузка
+
 https://www.youtube.com/watch?v=dcJtAIMrK7U     
+Эти тренировки бесполезны для сердца, а вы всё надеетесь. Работает другое.  
+
 https://www.youtube.com/watch?v=ssilqVhs270   
+Главный показатель здоровья. Самый лучший способ его усилить
+
 https://www.youtube.com/watch?v=dTV-Gi6lVh0  
+
+10 минут в неделю вместо 4,5 часа. Тренировка, которую почти все делают неправильно
+
+
 https://www.youtube.com/watch?v=Vir1M1CtwNQ  
 
 
