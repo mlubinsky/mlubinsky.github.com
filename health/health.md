@@ -20,6 +20,9 @@ https://www.youtube.com/watch?v=Vir1M1CtwNQ  Почему ходьба и бег
 https://www.youtube.com/watch?v=p2Tsc7b74t8 
 30 минут в неделю: на 40% меньше инфарктов после 60, и это не ходьба
 
+https://www.youtube.com/watch?v=MQNf2mHuRNs 
+Из всех добавок от старения пользу показали самые обычные. И это не новые «витамины долголетия»
+
 ## ...
 
 https://www.youtube.com/watch?v=wHoFIRw97Tg Это упражнение усиливает мужскую силу лучше Кегеля 
