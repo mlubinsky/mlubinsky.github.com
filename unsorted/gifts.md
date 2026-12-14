@@ -8,3 +8,26 @@ https://swnglab.com/products/swingpro%E2%84%A2
 
 https://mindlyplay.com/products/portable-table-tennis-game-set%E2%84%A2
 
+
+
+https://www.vat19.com/
+
+
+<https://www.icanvas.com/> Painting: Eric Waugh, Gustav Klimt 
+
+<https://www.greatbigcanvas.com/> Painting
+
+<https://www.art.com/>
+
+<https://everydaycarry.com/>
+
+<https://www.geekwrapped.com/unique-gifts-unusual-gift-ideas>
+
+<https://www.thisiswhyimbroke.com/gifts/gifts-for-geeks/>
+
+<https://gomboc-shop.com/>
+
+<http://www.dudeiwantthat.com/gift-guides/gifts-for-geeks.asp>
+
+<https://www.uncommongoods.com/fun/by-interest/geek-gifts>
+
