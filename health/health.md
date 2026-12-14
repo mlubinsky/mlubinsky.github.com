@@ -11,19 +11,20 @@ https://www.youtube.com/watch?v=ssilqVhs270
 Главный показатель здоровья. Самый лучший способ его усилить
 
 https://www.youtube.com/watch?v=dTV-Gi6lVh0  
-
 10 минут в неделю вместо 4,5 часа. Тренировка, которую почти все делают неправильно
 
 
-https://www.youtube.com/watch?v=Vir1M1CtwNQ  
+https://www.youtube.com/watch?v=Vir1M1CtwNQ  Почему ходьба и бег не делают вас выносливее. Без этого рост останавливается
 
 
 https://www.youtube.com/watch?v=p2Tsc7b74t8 
 30 минут в неделю: на 40% меньше инфарктов после 60, и это не ходьба
 
-https://www.youtube.com/watch?v=wHoFIRw97Tg
+## ...
 
-https://www.youtube.com/watch?v=iluRUZ8dZ0c
+https://www.youtube.com/watch?v=wHoFIRw97Tg Это упражнение усиливает мужскую силу лучше Кегеля 
+
+https://www.youtube.com/watch?v=iluRUZ8dZ0c Scientists Shocked: THIS Type of Exercise DRAMATICALLY Lowers Death Risk
 
 ### Insult
 
