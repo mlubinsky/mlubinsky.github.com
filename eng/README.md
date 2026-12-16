@@ -46,6 +46,8 @@ https://luke-mccarthy.com/
 https://www.youtube.com/watch?v=oVFNfYRLdqs 
 English Vocabulary: Perfect Pronunciation for 100’s of Words!
 
+https://www.youtube.com/watch?v=_a5rfapl2LA
+
 https://www.youtube.com/SoundsAmerican
 
 https://linktr.ee/improvepronunciation
