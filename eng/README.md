@@ -11,6 +11,8 @@ https://www.youtube.com/watch?v=rKabySLJSA4. Part 2
 
 https://www.youtube.com/watch?v=pyc2yslEo9Q
 
+https://www.youtube.com/@waiguofriendsenglish/playlists
+
 <https://www.youtube.com/playlist?list=PLYaLdgNAMCnlZMKfkumb7DCXrbSGmujIQ>
 
 <https://www.youtube.com/watch?v=Uxk9CbwW-7Y> 
@@ -78,6 +80,14 @@ https://www.youtube.com/watch?v=lacxb-UQn44  Звук [r], сочетания dr
  https://www.youtube.com/@PhoneticFanatic
 
  https://www.youtube.com/playlist?list=PLYmqlrWxtCnjr62ivxEe4oVuACJIM0JHs
+
+ https://www.youtube.com/watch?v=n8HK4rTTTdk Speak Like an American: Accent & Pronunciation Training
+
+ https://www.youtube.com/watch?v=rjCwER1Cy7Y&list=PL22PlEs4C28OQqfekW9KaLA454EI54JUZ
+
+ https://www.youtube.com/watch?v=59sWgIJV-FQ&list=PLAfDGqjbdfOY
+
+ https://www.youtube.com/playlist?list=PL22PlEs4C28OQqfekW9KaLA454EI54JUZ American Accent
 
 <https://medium.com/fantageek/improving-communication-english-pronunciation-108074236c80>
 
