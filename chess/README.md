@@ -6,6 +6,11 @@ The ability to play chess well is the sign of a wasted life."
  Paul Morphy
  ```
 
+https://lavichess.com/famous-games/
+
+https://historicalchessgames.com
+
+
 https://chessbook.com/ show your mistakes
 
 https://www.aichesscoach.net/
