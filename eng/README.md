@@ -61,6 +61,8 @@ https://www.youtube.com/watch?v=V9SroGtUgKo. Английские гласные
 https://www.youtube.com/watch?v=4SA6Ug-xQEs 
 3 American Accent Rules That Will Instantly Transform Your Accent
 
+https://www.youtube.com/playlist?list=PLDUDJOm2lsng
+
 https://www.youtube.com/watch?v=HuoWwvsKtWE
 
 https://www.youtube.com/watch?v=5nLXBRywSPI
