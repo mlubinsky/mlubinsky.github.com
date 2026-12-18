@@ -50,6 +50,9 @@ English Vocabulary: Perfect Pronunciation for 100’s of Words!
 
 https://www.youtube.com/watch?v=_a5rfapl2LA Sound Like You're From The USA In Only 2 Hours
 
+https://www.youtube.com/watch?v=pxmoui8cGu8 
+English Pronunciation A–Z: EVERY Way to Pronounce Every Letter | 100 Complete GUIDE!
+
 https://www.youtube.com/SoundsAmerican
 
 https://linktr.ee/improvepronunciation
