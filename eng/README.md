@@ -6,7 +6,7 @@
 - 
 “Shoulda / woulda / coulda” = сокращение от “should have / would have / could have”. «Бы да кабы» + и 3-я форма глагола
 
-https://www.youtube.com/watch?v=37x7oLjYPgM the BEST way to improve English speaking skills | 4.5 Hours of Super Sentences speaking practice
+https://www.youtube.com/watch?v=37x7oLjYPgM the BEST way to improve English speaking skills | 4.5 Hours of Super Sentences speaking practice. 
 https://www.youtube.com/watch?v=rKabySLJSA4. Part 2
 
 https://www.youtube.com/watch?v=pyc2yslEo9Q
@@ -48,10 +48,10 @@ https://luke-mccarthy.com/
 https://www.youtube.com/watch?v=oVFNfYRLdqs 
 English Vocabulary: Perfect Pronunciation for 100’s of Words!
 
-https://www.youtube.com/watch?v=_a5rfapl2LA Sound Like You're From The USA In Only 2 Hours
+https://www.youtube.com/watch?v=_a5rfapl2LA Sound Like You're From The USA In  (2 Hours)
 
 https://www.youtube.com/watch?v=pxmoui8cGu8 
-English Pronunciation A–Z: EVERY Way to Pronounce Every Letter | 100 Complete GUIDE!
+English Pronunciation A–Z: EVERY Way to Pronounce Every Letter | 100 Complete GUIDE (4 hours)
 
 https://www.youtube.com/SoundsAmerican
 
@@ -71,6 +71,8 @@ https://www.youtube.com/watch?v=HuoWwvsKtWE
 https://www.youtube.com/watch?v=5nLXBRywSPI
 
 <https://www.youtube.com/watch?v=c9vAMLqdjRA&list=PLuE-UWqSD08NeyC3FVuozkyX2GCjBxZWz> Английский язык с Мариной Озеровой
+
+https://www.youtube.com/watch?v=xLBF-KzOCc4 Согласные в английском языке. P, b, k, f, v, m, z, h, t, d, l, n с Мариной Озеровой
 
 https://www.youtube.com/playlist?list=PLGoW1FvZkI_U6ncSqLm__iHfo2C6AgTKr
 
