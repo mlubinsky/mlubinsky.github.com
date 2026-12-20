@@ -37,13 +37,19 @@ https://luke-mccarthy.com/
 
 ## Accent and Prononciation
 
-в русском языке звук [а] один. В английском их 6: 
+## в русском языке звук [а] один. В английском их 6: 
 1. короткий [ʌ] (duck), 
 1. длинный [a:] (garden), 
 1. широкий [æ] (family), 
 1. дифтонг [ai] (ice), дифтонг [aʊ] (cloud), 
 1. трифтонги [aiə] 
 1. [aʊə] (fire, flower)
+
+
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/58990225-d2b1-469a-a17c-476310b9bbae" />
+
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/fb700b83-800e-49a2-9290-200ba6c91679" />
+
 
 https://www.youtube.com/watch?v=oVFNfYRLdqs 
 English Vocabulary: Perfect Pronunciation for 100’s of Words!
