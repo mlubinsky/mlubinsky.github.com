@@ -3,8 +3,14 @@
 - Мог бы мне и позвонить ☎️ = you + could have + called me
 - я бы позвонил, но я работал = I + would have + called, but I was working 
 - ну надо было сказать мне = you + should have + told me
-- 
+  
 “Shoulda / woulda / coulda” = сокращение от “should have / would have / could have”. «Бы да кабы» + и 3-я форма глагола
+
+
+<img width="1080" height="1350" alt="image" src="https://github.com/user-attachments/assets/6c725ed5-fc36-41e7-95ff-aba5b5f08cc5" />
+
+
+
 
 https://www.youtube.com/watch?v=37x7oLjYPgM the BEST way to improve English speaking skills | 4.5 Hours of Super Sentences speaking practice. 
 https://www.youtube.com/watch?v=rKabySLJSA4. Part 2
