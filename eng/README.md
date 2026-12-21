@@ -39,6 +39,8 @@ https://luke-mccarthy.com/
 
 https://www.youtube.com/watch?v=Ft17a7tyjMM
 
+https://www.youtube.com/watch?v=RaNtF-BjJPQ
+
 ## в русском языке звук [а] один. В английском их 6: 
 1. короткий [ʌ] (duck), 
 1. длинный [a:] (garden), 
