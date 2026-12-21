@@ -50,6 +50,7 @@ https://luke-mccarthy.com/
 
 <img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/fb700b83-800e-49a2-9290-200ba6c91679" />
 
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/64e5a69d-4152-41e3-8350-77e168f851ec" />
 
 https://www.youtube.com/watch?v=oVFNfYRLdqs 
 English Vocabulary: Perfect Pronunciation for 100’s of Words!
