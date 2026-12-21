@@ -37,6 +37,8 @@ https://luke-mccarthy.com/
 
 ## Accent and Prononciation
 
+https://www.youtube.com/watch?v=Ft17a7tyjMM
+
 ## в русском языке звук [а] один. В английском их 6: 
 1. короткий [ʌ] (duck), 
 1. длинный [a:] (garden), 
