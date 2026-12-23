@@ -62,6 +62,9 @@ https://www.youtube.com/watch?v=RaNtF-BjJPQ
 
 <img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/64e5a69d-4152-41e3-8350-77e168f851ec" />
 
+
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/7693c862-5f6a-445a-9412-58344a84fb48" />
+
 https://www.youtube.com/watch?v=oVFNfYRLdqs 
 English Vocabulary: Perfect Pronunciation for 100’s of Words!
 
