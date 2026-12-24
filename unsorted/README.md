@@ -1,3 +1,6 @@
+
+Book https://nonviolentcommunication.com/product/nvc/ Nonviolent Communication: A Language of Life by Marshall B. Rosenberg, PhD.
+
 https://kodekloud.com/   DevOps training
 
 https://www.youtube.com/feed/playlists
