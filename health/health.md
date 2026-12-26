@@ -98,4 +98,6 @@ https://www.youtube.com/watch?v=BlO9LTLGEvg
 
 ### Self - Defence
 
+https://www.youtube.com/watch?v=mACpIlAQ23M Gadgets on Amazon
+
 https://www.youtube.com/watch?v=zdWGscMm8iU
