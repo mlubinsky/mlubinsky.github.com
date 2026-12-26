@@ -106,3 +106,9 @@ https://www.youtube.com/watch?v=jvR3NdmW_V0
 https://www.youtube.com/watch?v=epHz74RgyiM   Steel Pen Defence Gadget
 
 https://www.youtube.com/watch?v=zdWGscMm8iU
+
+
+##
+
+https://www.youtube.com/watch?v=Uy9MjoGDQV8 
+7 МИНУТ вечером с ОДНОЙ ГИРЕЙ 
