@@ -96,7 +96,7 @@ https://www.youtube.com/watch?v=BTpEKbddwWI
 https://www.youtube.com/watch?v=BlO9LTLGEvg
 
 
-### Self - Defence
+### Self - Defence Gargets
 
 https://www.youtube.com/watch?v=mACpIlAQ23M  12 Gadgets on Amazon
 
@@ -107,8 +107,11 @@ https://www.youtube.com/@JasonHansonSpyBriefing
 
 https://www.youtube.com/watch?v=epHz74RgyiM   Tactical Pen Defence Gadget
 
+## Street Fight
+
 https://www.youtube.com/watch?v=zdWGscMm8iU
 
+https://www.youtube.com/watch?v=-GX_cNEKtFI
 
 ##
 
