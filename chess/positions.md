@@ -25,6 +25,8 @@ PGN
 
 <img width="358" height="366" alt="image" src="https://github.com/user-attachments/assets/a05602bc-3836-43a3-849e-c8cf2ae66119" />
 
+<img width="285" height="277" alt="image" src="https://github.com/user-attachments/assets/29062300-9a3f-4e0a-b340-623e87b3dea9" />
+
 
 <img width="313" height="306" alt="image" src="https://github.com/user-attachments/assets/14ee6baf-d13a-47cb-b556-53bf7b137e3c" />
 
