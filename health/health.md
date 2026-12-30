@@ -103,6 +103,7 @@ https://www.youtube.com/watch?v=mACpIlAQ23M  12 Gadgets on Amazon
 https://www.youtube.com/watch?v=jvR3NdmW_V0  
 10 Home-Defense Weapons Amazon Still Ships to Anyone — No Permit Required 
 
+https://www.youtube.com/watch?v=w8qq04LlyMQ
 
 https://www.youtube.com/watch?v=QxjDRlGAJTw
 
