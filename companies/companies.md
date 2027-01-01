@@ -148,33 +148,33 @@ How to make Resume: https://habr.com/ru/articles/868344/
 
 Companies that are HIRING for 100% REMOTE
 
-Aurora-solar - https://lnkd.in/g6Fbm3DS
-Renaissanc - https://lnkd.in/gesiM_Dw
-Rec Room - https://lnkd.in/gErDuTNa
-VGS-https - ://lnkd.in/g7Ajb77F
-Patreon - https://lnkd.in/gzQptMcQ
-Beekeeper - https://lnkd.in/gxd7rs7Q
-GitHub - https://lnkd.in/gSY5d6Eu
-Upwork - https://lnkd.in/gt4HYmd6
-TestGorilla - https://lnkd.in/gC9mdCtB
-airspace-link - https://lnkd.in/gVfvwi5f
-Pearson - https://pearson.jobs/jobs/
-Confluent - https://lnkd.in/dNSTmUeH
-Cengage Group -https://lnkd.in/gGkT6jRZ
-Quest Software - https://lnkd.in/dkHSNGmM
-Kforce - https://lnkd.in/gYKxQXT3
-Upstart - https://lnkd.in/dGR4DJ52
-hims & hers - https://lnkd.in/gr_SdVdE
-UserGems - https://lnkd.in/gXi3mNf6
-blackbaud - https://lnkd.in/gb-bCTtJ
-Abnormal Security - https://lnkd.in/gn5M4VDF
-Cash App - https://lnkd.in/gdp8yUm8
-LogicGate - https://lnkd.in/gjgX27Bc
-Faire - https://lnkd.in/gYRNr9VM
-DocuSign - https://lnkd.in/ggfUncZf
-DealHub.io - https://lnkd.in/gyNED4yp
-Census - https://lnkd.in/gAq7PGzc
-Intrado - https://lnkd.in/gH3wuNWZ
+Aurora-solar - https://lnkd.in/g6Fbm3DS  
+Renaissanc - https://lnkd.in/gesiM_Dw  
+Rec Room - https://lnkd.in/gErDuTNa  
+VGS-https - ://lnkd.in/g7Ajb77F  
+Patreon - https://lnkd.in/gzQptMcQ  
+Beekeeper - https://lnkd.in/gxd7rs7Q  
+GitHub - https://lnkd.in/gSY5d6Eu  
+Upwork - https://lnkd.in/gt4HYmd6  
+TestGorilla - https://lnkd.in/gC9mdCtB  
+airspace-link - https://lnkd.in/gVfvwi5f  
+Pearson - https://pearson.jobs/jobs/  
+Confluent - https://lnkd.in/dNSTmUeH  
+Cengage Group -https://lnkd.in/gGkT6jRZ  
+Quest Software - https://lnkd.in/dkHSNGmM  
+Kforce - https://lnkd.in/gYKxQXT3  
+Upstart - https://lnkd.in/dGR4DJ52  
+hims & hers - https://lnkd.in/gr_SdVdE  
+UserGems - https://lnkd.in/gXi3mNf6  
+blackbaud - https://lnkd.in/gb-bCTtJ  
+Abnormal Security - https://lnkd.in/gn5M4VDF  
+Cash App - https://lnkd.in/gdp8yUm8  
+LogicGate - https://lnkd.in/gjgX27Bc  
+Faire - https://lnkd.in/gYRNr9VM  
+DocuSign - https://lnkd.in/ggfUncZf  
+DealHub.io - https://lnkd.in/gyNED4yp  
+Census - https://lnkd.in/gAq7PGzc  
+Intrado - https://lnkd.in/gH3wuNWZ  
 Cloudflare - https://lnkd.in/g9JPXp2F
 Funded. club - https://lnkd.in/gpH4FazA
 Workiva - https://lnkd.in/g-FUYYdR
