@@ -48,7 +48,7 @@ Filevine - legal AI platform for law firms (Salt Lake City)
 Baseten - AI inference platform (San Francisco)
 Adaptive Security - AI-powered security awareness (New York)
 ConnexAI - AI customer-experience platform (Manchester)
-```
+
 
  Mercor: mercor.com/careers
 micro1: micro1.ai/careers
@@ -63,6 +63,7 @@ Toloka: toloka.ai/careers
 Cohere: cohere.com/careers
 OpenArt AI: openart.ai/careers
 Owner.com: owner.com/careers
+```
 
 VLM Run (https://vlm.run) | 1x Infrastructure Engineer + 2x AI/ML Engineer | Santa Clara, CA (HQ)
 VLM Run is building infrastructure for production Vision-Language Model (VLM) systems — fast inference, tool-use + orchestration, reliable structured outputs, and the observability to iterate quickly. We’re a deeply technical team of veteran AI / computer-vision engineers (20+ years combined, MIT/CMU PhDs) who’ve shipped production ML infrastructure across autonomous driving and LLMs.
