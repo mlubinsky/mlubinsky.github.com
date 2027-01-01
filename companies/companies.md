@@ -3,7 +3,7 @@ https://github.com/santifer/career-ops
 
 https://github.com/madhavkapoor1/JobScout
 
-https://github.com/santifer/career-ops
+ https://www.getclera.com/
 
 https://us.meta.talentnet.community/jobs/applied
 
