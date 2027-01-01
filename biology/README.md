@@ -74,16 +74,19 @@ https://github.com/wheretrue/biobear
 biobear is a Python library designed for reading and searching bioinformatic file formats,
  using Rust as its backend and producing Arrow Batch Readers and other downstream formats (like polars or duckdb).
 
-The python package has minimal dependencies and only requires Polars. Biobear can be used to read various bioinformatic file formats,
+The python package has minimal dependencies and only requires Polars. 
+Biobear can be used to read various bioinformatic file formats,
 including FASTA, FASTQ, VCF, BAM, and GFF locally or from an object store like S3.
 It can also query some indexed file formats locally like VCF and BAM.
 ```
 
 https://github.com/bigdatagenomics/adam
 ```
-ADAM is a library and command line tool that enables the use of Apache Spark to parallelize genomic data analysis across cluster/cloud computing environments.
+ADAM is a library and command line tool that enables the use of Apache Spark to parallelize genomic 
+data analysis across cluster/cloud computing environments.
  ADAM uses a set of schemas to describe genomic sequences, reads, variants/genotypes, and features,
-and can be used with data in legacy genomic file formats such as SAM/BAM/CRAM, BED/GFF3/GTF, and VCF, as well as data stored in the columnar Apache Parquet format.
+and can be used with data in legacy genomic file formats such as SAM/BAM/CRAM, BED/GFF3/GTF, and VCF, 
+as well as data stored in the columnar Apache Parquet format.
 On a single node, ADAM provides competitive performance to optimized multi-threaded tools,
  while enabling scale out to clusters with more than a thousand cores. ADAM's APIs can be used from Scala, Java, Python, R, and SQL.
 ```
@@ -120,12 +123,14 @@ https://en.wikipedia.org/wiki/Allele
 ```
 An allele[1], or allelomorph, is a variant of the sequence of nucleotides at a particular location, or locus, on a DNA molecule.[2]
 
-Alleles can differ at a single position through single nucleotide polymorphisms (SNP),[3] but they can also have insertions and deletions of up to several thousand base pairs.[4]
+Alleles can differ at a single position through single nucleotide polymorphisms (SNP),[3] 
+but they can also have insertions and deletions of up to several thousand base pairs.[4]
 Homozygous and heterozygous are terms that are used to describe allele pairs. 
 Individuals carrying two identical alleles (RR or rr) are known as homozygous. 
 While individual organisms bearing different alleles (Rr) are known as heterozygous.
 Being homozygous for a particular gene means you inherited two identical versions.
- It's the opposite of a heterozygous genotype, where the alleles are different. People who have recessive traits, like blue eyes or red hair, are always homozygous for that gene.
+ It's the opposite of a heterozygous genotype, where the alleles are different. 
+ People who have recessive traits, like blue eyes or red hair, are always homozygous for that gene.
 ```
 ### VCF  Variant Call Format 
 https://www.biostars.org/p/200986/
@@ -133,7 +138,8 @@ https://www.biostars.org/p/200986/
 https://gemini.readthedocs.io/en/latest/content/database_schema.html
 
 ```
-VCF file has samples. Each sample is attached to a variant . The variant database contains chr,pos,ref,alt as a unique key. info field in "sample_has_variant" contains optional values( Postgre Array type).
+VCF file has samples. Each sample is attached to a variant . The variant database contains chr,pos,ref,alt as a unique key. 
+info field in "sample_has_variant" contains optional values( Postgre Array type).
 genotype field contains : 0 = homozygotes ref , 1 = heterozygote 2 = homozygote alt -1 = composite
 
 VCF (and gVCF) files are text, and they are usually gzipped. 
@@ -241,7 +247,8 @@ FASTA файл — это файл без вероятностей, FASTQ — э
 
  геномный ассемблер (сборщик) — это программа, которая принимает на вход короткие (несколько сотен нуклеотидов) перекрывающиеся кусочки генома,
 называемые ридами (reads), и собирает их в единую последовательность.
-Точнее, пытается собрать — в большинстве случаев даже для относительно небольших бактериальных геномов (несколько миллионов нуклеотидов) цельной последовательности не получается.
+Точнее, пытается собрать — 
+в большинстве случаев даже для относительно небольших бактериальных геномов (несколько миллионов нуклеотидов) цельной последовательности не получается.
 
 https://habr.com/ru/companies/JetBrains-education/articles/238759/
 
@@ -252,13 +259,15 @@ https://habr.com/ru/companies/JetBrains-education/articles/238759/
 
 Современные методы секвенирования дают огромный объем информации о полиморфизме генома, то есть отличиях индивидуальных геномов друг от друга.
  Эти отличия (варианты) возникают в результате мутаций при репликации ДНК и частично фиксируются в популяции.
-Распространенность, локализация и функциональный эффект геномных вариантов сильно различаются – от полной летальности до отсутствия какого-либо влияния на индивидуальный фенотип.
+Распространенность, локализация и функциональный эффект геномных вариантов сильно различаются – 
+от полной летальности до отсутствия какого-либо влияния на индивидуальный фенотип.
 
 Обычно геном обозначают некоторый участок ДНК, отвечающий за синтез некоторого белка (оставим в стороне множество генов, не являющихся белок-кодирующими).
 ДНК сначала считывается в РНК (это зовется транскрипцией). Есть участок старта гена, зовущийся промотером.
 У эукариот, как вам правильно подметили, всё сложно. Промотер чётко не выделяется и вообще стартов транскрипции у гена может быть несколько разных.
 Затем альтернативный сплайсинг делает из этих РНК несколько разных изоформ — «транскриптов». И только затем РНК превращается в белок в ходе трансляции.
  Этот последний этап — единственный более-менее стандартизованный.
+ 
 В генетическом коде, который используется при трансляции, есть последовательности нуклеотидов, маркирующих старт- и стоп-кодоны.
  Это наиболее похоже на то, что вы описываете, когда говорите про признаки начала и конца (называется это поиском открытой рамки считывания) — но это поиск скорее белка, чем «гена».
 Но экспериментально вы можете отсеквенировать РНК и хотя бы понять, где начинается кончается область, которая транскрибируется —
@@ -278,7 +287,8 @@ https://thegeneticgenealogist.com/2013/09/22/what-else-can-i-do-with-my-dna-test
 Изменчивость между людьми — примерно 1 нуклеотид на тысячу. Соответственно ~3 миллиона нуклеотидов на геном.
  для каждого изменения нашей ДНК достаточно сохранить только различия от эталонного генома. Обычно они сохраняются в файле VCF (Variant Call Format).
 
- Обычно имеются треки с геномными вариациями, которые, например, отличают различных людей друг от друга. Часто вариации выражаются в виде точечных мутаций,
+ Обычно имеются треки с геномными вариациями, которые, например, отличают различных людей друг от друга. 
+ Часто вариации выражаются в виде точечных мутаций,
 однонуклеотидных замен (Single-nucleotide polymorphism, SNP).
 Многие из этих мутаций найдены при сравнении результатов секвенирования геномов разных людей и помещены в специальные базы данных (например, dbSNP)
 
@@ -553,6 +563,9 @@ https://www.youtube.com/channel/UCY41Iz96tJZMEp1qyLH-LYQ
 
 
 ### Molecular motors
+
+https://www.quantamagazine.org/what-physical-life-force-turns-biologys-wheels-20260420
+
 How Molecular Motors Extract Order from Chaos(A Key Issues Review)
 Peter M Hoffmann
 https://cpb-us-e1.wpmucdn.com/s.wayne.edu/dist/c/2/files/2018/07/MolecMachinesv7-1cpb97f.pdf
