@@ -1,6 +1,8 @@
 ## Job search
 https://github.com/santifer/career-ops
 
+https://jobalate.com/
+
 https://github.com/madhavkapoor1/JobScout
 
  https://www.getclera.com/
