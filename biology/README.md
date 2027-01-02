@@ -1,5 +1,9 @@
 ## Biology
 
+Periodic Table
+https://vester.si/our-elements/
+
+
 https://arxiv.org/pdf/2604.03835
 The Unreasonable Effectiveness of Physics in Biology
 
