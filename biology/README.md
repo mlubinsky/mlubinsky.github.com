@@ -3,6 +3,10 @@
 https://arxiv.org/pdf/2604.03835
 The Unreasonable Effectiveness of Physics in Biology
 
+
+https://www.athanorlab.com/molchanica  A visual tool for structural biology and drug design
+Free and open source (MIT). Combines capabilities found in PyMOL, Chimera, Coot, VMD, and Avogadro with integrated molecular dynamics.
+
 https://habr.com/ru/articles/1107050/ Эволюция и термодинамика
 
 https://matthewleighton.substack.com/p/how-hot-are-mitochondria How hot is mitochondria?
